@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleat.org">
+<head>
+	<title>Email Verification</title>
+</head>
+<body>
+	<h1>Login Through Email</h1>
+	<form th:action="@{/email/send-otp}" method="post">
+		<label>Email:</label>
+		<input type="email" name="email" placeholder="Enter your email e.g abc@gmail.com" required/>
+		<button type="submit">Send OTP</button>
+	</form>
+</body>
+</html>

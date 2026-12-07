@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+	<title>Verify OTP</title>
+</head>
+<body>
+	<h1>Verify OTP</h1>
+
+	<p> Enter OTP </p>
+	
+	<p th:if="${error}"	
+	   th:text="${error}">
+	</p>
+	
+	<form th:action="@{/email/verify-otp}" method="post">
+		<label>OTP</label>
+		
+		<input type="text" name="otp" placeholder="Enter your 6 digit OTP" maxlength="6" required/>
+		<buttom type="submit">Verify OTP</buttom>
+	
+	</form>
+	
+</body>
+</html>
